@@ -26,6 +26,23 @@ Together, these technologies enable this app to have the following features:
 
 ![ai-company-researcher-architecture](https://github.com/user-attachments/assets/134de859-ac38-4816-9113-2d0081870a87)
 
+
+## Betting App MVP (DraftKings-style concept)
+
+This repository now includes a lightweight sportsbook engine example in `src/bettingApp.ts`.
+
+Features in this MVP:
+- user wallet management (`createUser`, `deposit`, `getBalance`)
+- match creation with American odds
+- single and parlay bet placement
+- bet settlement based on posted match results
+
+Run the demo:
+
+```bash
+yarn demo:betting
+```
+
 ## Table of contents
 
 - [Quickstart](#quickstart)
