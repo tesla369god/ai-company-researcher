@@ -115,3 +115,7 @@ This will run the `demo.ts` file, which will start the workflow and stream the o
 You can customize the generated reports, you can modify the prompts in the `generateReport.ts` to change the style, content and format. In `fallbackSearch.ts`, you can change the queries used to fetch extra information via web search. In `extractCompanyData.ts` you can modify the prompt used by firecrawl to extract specific structured data from web pages it crawls.
 
 If you want to change the schema of data extracted from web pages and used to generate the report, you can change it in `schema.ts.`
+
+## Additional Modeling Resource
+
+- For users exploring betting-style probability modeling workflows (for example NFL Draft longshot analysis with gradient boosting), see `docs/nfl-draft-longshot-modeling.md` and `scripts/nfl_draft_longshot_model.py`.
